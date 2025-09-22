@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+face-recognition
+dlib-bin
+opencv-python-headless
+numpy
+python-multipart
+requests
